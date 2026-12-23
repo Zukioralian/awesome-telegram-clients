@@ -1,3 +1,5 @@
+![Awesome Telegram Clients](assets/banner-split.svg)
+
 # Awesome Telegram Clients
 
 Каталог альтернативных клиентов Telegram. В базе 590 профилей с описаниями, платформами, лицензиями, ссылками на проекты и датами последних коммитов или релизов.

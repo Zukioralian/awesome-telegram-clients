@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Telegram Clients</title>
+  <desc id="desc">Purple Material-style banner with a client catalog illustration and platform pills.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1D1826"/><stop offset=".5" stop-color="#262030"/><stop offset="1" stop-color="#2C233A"/></linearGradient>
+    <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#6750A4"/><stop offset="1" stop-color="#4F378B"/></linearGradient>
+    <linearGradient id="text" x2="0" y2="1"><stop stop-color="#F7F1FF"/><stop offset="1" stop-color="#D0BCFF"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#6750A4" stop-opacity=".26"/><stop offset="1" stop-color="#6750A4" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="1200" height="430" rx="38"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="430" fill="url(#bg)"/>
+    <ellipse cx="1140" cy="40" rx="420" ry="330" fill="url(#glow)"/>
+    <ellipse cx="50" cy="430" rx="320" ry="200" fill="url(#glow)"/>
+    <g fill="none" stroke="#51416F" stroke-width="1.5">
+      <ellipse cx="946" cy="219" rx="230" ry="135" transform="rotate(-28 946 219)"/>
+      <ellipse cx="946" cy="219" rx="218" ry="110" transform="rotate(32 946 219)"/>
+      <circle cx="946" cy="219" r="173" stroke-dasharray="4 10"/>
+    </g>
+    <circle cx="1140" cy="123" r="5" fill="#D0BCFF"/><circle cx="771" cy="294" r="4" fill="#A98BFA"/>
+    <rect x="56" y="48" width="62" height="62" rx="20" fill="url(#accent)"/>
+    <g fill="none" stroke="#EADDFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="70" y="65" width="34" height="28" rx="6"/><path d="m78 74 5 5-5 5m12 0h7"/></g>
+    <g font-family="Inter, system-ui, sans-serif">
+      <text x="136" y="85" font-size="13" font-weight="700" letter-spacing="3" fill="#A98BFA">THE CLIENT CATALOG</text>
+      <g fill="url(#text)" font-size="66" font-weight="800" letter-spacing="-3"><text x="52" y="190">Awesome</text><text x="52" y="263">Telegram Clients</text></g>
+      <text x="56" y="308" font-size="21" fill="#D0BCFF" opacity=".86">Explore clients. Compare features. Find your fit.</text>
+      <g font-size="15" font-weight="600" fill="#EADDFF">
+        <rect x="56" y="346" width="131" height="38" rx="19" fill="#30263D" stroke="#51416F" stroke-width="1.5"/><circle cx="75" cy="365" r="3" fill="#D0BCFF"/><text x="88" y="370">590 profiles</text>
+        <rect x="197" y="346" width="151" height="38" rx="19" fill="#30263D" stroke="#51416F" stroke-width="1.5"/><circle cx="216" cy="365" r="3" fill="#A98BFA"/><text x="229" y="370">Cross-platform</text>
+        <rect x="358" y="346" width="92" height="38" rx="19" fill="#30263D" stroke="#51416F" stroke-width="1.5"/><circle cx="377" cy="365" r="3" fill="#EADDFF"/><text x="390" y="370">Beta</text>
+      </g>
+    </g>
+    <rect x="756" y="94" width="366" height="252" rx="24" fill="#191420" stroke="#51416F" stroke-width="1.5"/>
+    <path d="M780 94h318q24 0 24 24v23H756v-23q0-24 24-24" fill="#30263D"/>
+    <circle cx="778" cy="118" r="4" fill="#A98BFA"/><circle cx="793" cy="118" r="4" fill="#6750A4"/><circle cx="808" cy="118" r="4" fill="#51416F"/>
+    <text x="1098" y="122" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#CAC4D0">clients / catalog</text>
+    <g font-family="Inter, system-ui, sans-serif" font-size="15" fill="#EADDFF">
+      <rect x="776" y="160" width="326" height="48" rx="14" fill="#2B2238"/><circle cx="800" cy="184" r="9" fill="#6750A4"/><text x="822" y="190">Desktop</text><rect x="1013" y="179" width="66" height="8" rx="4" fill="#51416F"/>
+      <rect x="776" y="218" width="326" height="48" rx="14" fill="#30263D"/><circle cx="800" cy="242" r="9" fill="#A98BFA"/><text x="822" y="248">Mobile</text><rect x="1013" y="237" width="49" height="8" rx="4" fill="#6750A4"/>
+      <rect x="776" y="276" width="326" height="48" rx="14" fill="#2B2238"/><circle cx="800" cy="300" r="9" fill="#4F378B"/><text x="822" y="306">Web &amp; Terminal</text><rect x="1013" y="295" width="57" height="8" rx="4" fill="#51416F"/>
+    </g>
+  </g>
+</svg>
